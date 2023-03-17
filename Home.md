@@ -18,9 +18,6 @@
 
 #### 💻 [Code C](#CodeC)
 	
+-------------------------------
 ## Revisions
 	
-## Numérique
-## Analogique
-## Puissance DC/DC
-## Code C
