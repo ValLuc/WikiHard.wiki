@@ -19,6 +19,10 @@
 
 
 #### 💻 [Code C](#CodeC)
+* STM32 CubeIDE
+
+#### 💻 [Routage & CAO](#Routage-&-CAO)
+* Altium Designer
 	
 -------------------------------
 ## Revisions
