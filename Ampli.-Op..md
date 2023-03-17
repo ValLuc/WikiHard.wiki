@@ -1,15 +1,20 @@
-## Sommaire
+# Sommaire
 
 * [Les bases](#Les-bases)
-* Montages a base d'A.OP.
+* [Montages a base d'A.OP.](Montages-a-base-d'A.OP.)
+    * [1. Montage suiveur](#1-Montage-suiveur)
+    * [2. Montage non-inverseur](#2-Montage-non-inverseur)
+    * [3. Montage inverseur](#3-Montage-inverseur)
 * Les bonnes références
 
+**Sources :** 
+* [_Sonelec-Musique_](https://www.sonelec-musique.com/electronique_theorie_aop.html)
+* [_Elektronique_](http://www.elektronique.fr/cours/AOP/aop-montages-de-base.php)
 
-### Les bases
+# Les bases
 
-**Source :** [-"Sonelec-Musique"_](https://www.sonelec-musique.com/electronique_theorie_aop.html)
 
-### **C'est quoi ?**
+## **C'est quoi ?**
 
 Qu'est-ce qu'un amplificateur opérationnel (ou amplificateur linéaire intégré) ? Il s'agit d'un composant électronique qui permet d'effectuer une amplification différentielle sous forme d'opération mathématique simple (addition, soustraction, multiplication) et qui possède au moins 5 broches de connexion :
 
@@ -22,7 +27,7 @@ Ce circuit est quasiment toujours représenté sous la forme d'un triangle avec 
 
 ![image](https://user-images.githubusercontent.com/43466100/225946576-572add50-1a56-4944-ae47-df1fda184571.png)
 
-###### Les paramètres notables 
+##Les paramètres notables 
 
 **AC et DC** - En mode de couplage direct (sans [condensateur de liaison](https://www.sonelec-musique.com/electronique_theorie_condensateur_liaison.html)), un AOP peut traiter des tensions continues ou alternatives. 
     
@@ -57,3 +62,41 @@ Ce circuit est quasiment toujours représenté sous la forme d'un triangle avec 
 **Distorsion** - Le taux de distorsion exprime la "quantité de déformation" que subit le signal de sortie par rapport au signal d'entrée. Il peut être exprimé en pourcentage (par exemple distorsion de 0,01%) ou en décibels (par exemple -90 dBc). Un taux de distorsion n'est significatif que si on précise dans quelles conditions il a été mesuré. Dire qu'un AOP présente un très faible taux de distorsion harmonique avec un signal d'entrée de 1 kHz / 1 V / gain de 10 et sortie chargée sous 10 kO ne renseigne aucunement sur les capacités du composant à traiter un signal d'entrée de100 kHz / 4 V / gain de 100 et sortie chargée sous 1 kO !
     
 **Boîtier (package)** - Un même AOP peut être proposé dans différents types de boîtier par son fabricant : DIL, SIL, SOIC, etc. L'amateur comme moi préfère les gros boîtiers qui se manipulent aisément. Je regarde toujours d'un oeil douteux un AOP à 8 broches tenant sur une surface de 2mm x 2mm...
+
+**PSRR (Power Supply Rejection Ratio)** - C'est la capacité d'un AOP a "filtrer" les perturbations provenant de son alimentation afin de ne pas les retrouver dans sa sortie. Cette valeur est exprimée en dB. 
+
+---------------------------------------------------------------
+## Montages a base d'A.OP.
+
+-----------
+### 1. Montage suiveur
+
+Vs = Ve 
+
+Montage utilisé afin d'avoir une forte impédance d'entrée et une faible impédance de sortie.
+
+![image](https://user-images.githubusercontent.com/43466100/225955143-22cca5a8-91be-4103-a423-fa72a7130068.png)
+
+ 
+-----------
+### 2. Montage non-inverseur
+
+Vs = Ve * (1 + R2/R1)
+
+Montage utilisé pour amplifier une tension appliquée en entrée
+
+![image](https://user-images.githubusercontent.com/43466100/225954902-eb675dc4-7c4c-44b2-96f9-005f5a1e19f1.png)
+
+-----------
+### 3. Montage inverseur
+
+Vs = Ve * -R2/R1
+
+Vs peut être soit :
+
+* amplifiée: lorsque R1 › R2
+* atténuée: lorsque R1 ‹ R2
+
+Montage utilisé pour amplifier ou atténuer une tension appliquée en entrée
+
+![image](https://user-images.githubusercontent.com/43466100/225955210-a313264a-e95b-479e-a723-848aae21d02d.png)
