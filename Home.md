@@ -20,4 +20,5 @@
 	
 -------------------------------
 ## Revisions
-	
+
+| Date | Sujet | Description | |----------|:-------------:|------:| | col 1 is| left-aligned | $1600 |
