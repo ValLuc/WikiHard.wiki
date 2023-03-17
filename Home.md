@@ -5,20 +5,18 @@
 #### 0️1️ [Numérique](Numérique)
 
 * [STM32](STM32)
-
-[CAN Bus](CAN Bus)
-
-	• Processeur
-	• FPGA
+* [CAN Bus](CAN-Bus)
+* Processeur
+* FPGA
   
 #### ⚡ [Analogique](#Analogique)
-	• Ampli. Op.
-	• Capteurs
+* Ampli. Op.
+* Capteurs
   
 #### 🔌 [Puissance DC/DC](#Puissance)
-	• DC/DC Circuits intégrés
-	• DC/DC Buck simple
-	• DC/DC Buck entrelacés 
+* DC/DC Circuits intégrés
+* DC/DC Buck simple
+* DC/DC Buck entrelacés 
 
 #### 💻 [Code C](#CodeC)
 	
