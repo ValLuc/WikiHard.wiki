@@ -25,6 +25,10 @@
 * Altium Designer
 	
 -------------------------------
+## Note
+
+Lien noir ? -> Page non commencée
+
 ## Revisions
 
 | Date | Sujet | Description | 
