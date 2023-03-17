@@ -1,4 +1,4 @@
-# :pencil: WikiHard 
+# 📝 WikiHard 
 
 ## Sommaire
 
