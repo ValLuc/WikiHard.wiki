@@ -10,7 +10,7 @@
 * FPGA
   
 #### ⚡ [Analogique](#Analogique)
-* [Ampli. Op.](Ampli.Op.)
+* [Ampli. Op.](Ampli.-Op.)
 * Capteurs
   
 #### 🔌 [Puissance DC/DC](#Puissance)
