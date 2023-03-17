@@ -100,3 +100,14 @@ Vs peut être soit :
 Montage utilisé pour amplifier ou atténuer une tension appliquée en entrée
 
 ![image](https://user-images.githubusercontent.com/43466100/225955210-a313264a-e95b-479e-a723-848aae21d02d.png)
+
+-----------
+### 4. Montage différentiel
+
+Vs = (Vp - Vn) * (R2/R1) 
+
+Les deux R1 doivent absolument être identiques
+Les deux R2 doivent absolument être identiques 
+
+![image](https://user-images.githubusercontent.com/43466100/225959211-6b0e9847-c482-4923-acff-5ab00371ba8c.png)
+
