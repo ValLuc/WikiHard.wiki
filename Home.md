@@ -2,12 +2,12 @@
 
 ## Sommaire
 
-#### 0️1️[Numérique](#Numérique)
+#### 0️1️ [Numérique](#Numérique)
 	• STM32
 	• Processeur
 	• FPGA
   
-#### ⚡[Analogique](#Analogique)
+#### ⚡ [Analogique](#Analogique)
 	• Ampli. Op.
 	• Capteurs
   
@@ -16,7 +16,7 @@
 	• DC/DC Buck simple
 	• DC/DC Buck entrelacés 
 
-#### 💻 [Code C](#Code C)
+#### 💻 [Code C](#CodeC)
 	
 ## Revisions
 	
