@@ -2,22 +2,25 @@
 
 ## Sommaire
 
-#### :zero::one:[Numérique](#Numérique)
+#### 0️1️[Numérique](#Numérique)
 	• STM32
 	• Processeur
 	• FPGA
   
-#### :zap:[Analogique](#Analogique)
+#### ⚡[Analogique](#Analogique)
 	• Ampli. Op.
 	• Capteurs
   
-#### :electric_plug: [Puissance DC/DC](#Puissance)
+#### 🔌 [Puissance DC/DC](#Puissance)
 	• DC/DC Circuits intégrés
 	• DC/DC Buck simple
 	• DC/DC Buck entrelacés 
+
+#### 💻 [Code C](#Code C)
 	
 ## Revisions
 	
 ## Numérique
 ## Analogique
 ## Puissance DC/DC
+## Code C
