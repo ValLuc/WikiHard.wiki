@@ -14,9 +14,9 @@
 * Capteurs
   
 #### 🔌 [Puissance DC/DC](#Puissance)
-* DC/DC Circuits intégrés
-* DC/DC Buck simple
-* DC/DC Buck entrelacés 
+* Circuits intégrés
+* Buck simple & entrelacés
+
 
 #### 💻 [Code C](#CodeC)
 	
