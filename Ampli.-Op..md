@@ -129,7 +129,7 @@ $Vs = ((R2 + R1) / (n * R1)) * (V1 + V2 + ... + Vn) $
 
 OU
 
-$Vs = ((R2 + R1) / (n * R1)) * \sum_ {i=1}^{n}Vi    \sum_{n=1}^{10} n^2$ 
+$Vs = ((R2 + R1) / (n * R1)) * \sum_{i=1}^n Vi$ 
 
 Il est possible d'ajouter autant d'entrée que voulu a partir du moment ou on ajoute une R0 par entrée
 R0 doit être au moins égale ou supéreure a R1
