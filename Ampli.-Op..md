@@ -81,7 +81,7 @@ Montage utilisé afin d'avoir une forte impédance d'entrée et une faible impé
 -----------
 ### 2. Montage non-inverseur
 
-Vs = Ve * (1 + R2/R1)
+$Vs = Ve * (1 + R2/R1)$
 
 Montage utilisé pour amplifier une tension appliquée en entrée
 
@@ -108,6 +108,15 @@ Vs = (Vp - Vn) * (R2/R1)
 
 Les deux R1 doivent absolument être identiques
 Les deux R2 doivent absolument être identiques 
+
+![image](https://user-images.githubusercontent.com/43466100/226651911-39cd7adc-e744-44c5-9440-b680db42427c.png)
+
+-----------
+### 4. Montage sommateur
+
+Vs = V1 * -(R3/R1) - V2 * (R3/R2) 
+
+Si R1=R2=R3 Alors Vs = -(V1+V2)
 
 ![image](https://user-images.githubusercontent.com/43466100/225959211-6b0e9847-c482-4923-acff-5ab00371ba8c.png)
 
