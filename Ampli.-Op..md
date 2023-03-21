@@ -5,7 +5,10 @@
     * [1. Montage suiveur](#1-Montage-suiveur)
     * [2. Montage non-inverseur](#2-Montage-non-inverseur)
     * [3. Montage inverseur](#3-Montage-inverseur)
-* Les bonnes références
+    * [4. Montage différentiel](#4-Montage-différentiel)
+    * [5. Montage sommateur](#5-Montage-sommateur)
+    * [6. Montage sommateur non-inverseur (extensible a n-entrées)](#6-Montage-sommateur-non-inverseur-extensible-a-n-entrées)
+    * Les bonnes références
 
 **Sources :** 
 * [_Sonelec-Musique_](https://www.sonelec-musique.com/electronique_theorie_aop.html)
@@ -71,7 +74,7 @@ Ce circuit est quasiment toujours représenté sous la forme d'un triangle avec 
 -----------
 ### 1. Montage suiveur
 
-Vs = Ve 
+$Vs = Ve $
 
 Montage utilisé afin d'avoir une forte impédance d'entrée et une faible impédance de sortie.
 
@@ -81,7 +84,7 @@ Montage utilisé afin d'avoir une forte impédance d'entrée et une faible impé
 -----------
 ### 2. Montage non-inverseur
 
-$Vs = Ve * (1 + R2/R1)$
+$Vs = Ve * (1 + {R2 \over R1})$
 
 Montage utilisé pour amplifier une tension appliquée en entrée
 
@@ -90,7 +93,7 @@ Montage utilisé pour amplifier une tension appliquée en entrée
 -----------
 ### 3. Montage inverseur
 
-Vs = Ve * -R2/R1
+$Vs = Ve * {-R2 \over R1}$
 
 Vs peut être soit :
 
@@ -104,7 +107,7 @@ Montage utilisé pour amplifier ou atténuer une tension appliquée en entrée
 -----------
 ### 4. Montage différentiel
 
-Vs = (Vp - Vn) * (R2/R1) 
+$Vs = (Vp - Vn) * {R2 \over R1}$
 
 Les deux R1 doivent absolument être identiques
 Les deux R2 doivent absolument être identiques 
@@ -112,11 +115,23 @@ Les deux R2 doivent absolument être identiques
 ![image](https://user-images.githubusercontent.com/43466100/226651911-39cd7adc-e744-44c5-9440-b680db42427c.png)
 
 -----------
-### 4. Montage sommateur
+### 5. Montage sommateur 
 
-Vs = V1 * -(R3/R1) - V2 * (R3/R2) 
+$Vs = V1 * -(R3/R1) - V2 * (R3/R2) $
 
 Si R1=R2=R3 Alors Vs = -(V1+V2)
 
 ![image](https://user-images.githubusercontent.com/43466100/225959211-6b0e9847-c482-4923-acff-5ab00371ba8c.png)
 
+### 6. Montage sommateur non-inverseur (extensible a n-entrées)
+
+$Vs = ((R2 + R1) / (n * R1)) * (V1 + V2 + ... + Vn) $
+
+OU
+
+$Vs = ((R2 + R1) / (n * R1)) * \sum_ {i=1}^{n}Vi    \sum_{n=1}^{10} n^2$ 
+
+Il est possible d'ajouter autant d'entrée que voulu a partir du moment ou on ajoute une R0 par entrée
+R0 doit être au moins égale ou supéreure a R1
+
+![image](https://user-images.githubusercontent.com/43466100/226656494-4ca12254-7738-451c-9d02-98975c450b0f.png)
