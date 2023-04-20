@@ -13,7 +13,7 @@
 * [Ampli. Op.](Ampli.-Op.)
 * Capteurs
   
-#### 🔌 [Puissance DC/DC](#Puissance)
+#### 🔌 [Puissance DC DC](#Puissance-DC-DC)
 * Circuits intégrés
 * Buck entrelacés
 
