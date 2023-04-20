@@ -15,7 +15,7 @@
   
 #### 🔌 [Puissance DC/DC](#Puissance)
 * Circuits intégrés
-* Buck simple & entrelacés
+* Buck entrelacés
 
 
 #### 💻 [Code C](#CodeC)
