@@ -23,7 +23,7 @@
 
 #### 💻 [Routage & CAO](#Routage-&-CAO)
 * Altium Designer
-	* Points de tests pour l'assemblage
+	* [Points de tests pour l'assemblage](AssemblyTestpoint)
 -------------------------------
 ## Note
 
