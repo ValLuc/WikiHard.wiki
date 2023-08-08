@@ -22,8 +22,8 @@
 * STM32 CubeIDE
 
 #### 💻 [Routage & CAO](#Routage-&-CAO)
-* Altium Designer
-	* [Points de tests pour l'assemblage](AssemblyTestpoint)
+* [Altium Designer](Altium Designer)
+	* Points de tests pour l'assemblage
 -------------------------------
 ## Note
 
